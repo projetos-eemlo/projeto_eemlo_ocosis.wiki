@@ -1,4 +1,4 @@
-# 👋 Welcome to the **projeto_eemlo_ocosis** Wiki!
+# 👋 Bem-vindo ao **projeto_eemlo_ocosis** Wiki!
 
 Este espaço foi criado para centralizar todas as informações, documentações e orientações relacionadas ao desenvolvimento do **Sistema de Ocorrências** da escola.  
 
