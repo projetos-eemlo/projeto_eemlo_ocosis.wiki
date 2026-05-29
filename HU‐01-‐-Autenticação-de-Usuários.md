@@ -1,4 +1,4 @@
-# [Cabeçalho / Identificação]
+# [HU‐01 ‐ Autenticação de Usuários]
 * Escola Estadual Maria de Lourde Oliveira
 * Projeto: OCOSIS (Sistema de Ocorrencias)
 * Cliente: Direção
