@@ -1,6 +1,8 @@
 # 📌 OCOSIS - Sistema de Ocorrências Escolares (2026)
 
-> **Escopo Geral:** O sistema funcionará em pelo menos três computadores administradores da escola. Conta com controle de acesso para direção ~~~, supervisão e professores~~~ . O foco principal é o registro digitalizado de infrações (com uso do SIMADE, calendário retroativo e múltiplas infrações) e ferramentas de busca avançada para a gestão escolar.
+> **Escopo Geral:** O sistema funcionará em pelo menos três computadores administradores da escola. Conta com controle de acesso para direção ~~~, supervisão e professores~~~ .
+
+O foco principal é o registro digitalizado de infrações (com uso do SIMADE, calendário retroativo e múltiplas infrações) e ferramentas de busca avançada para a gestão escolar.
 
 ---
 
