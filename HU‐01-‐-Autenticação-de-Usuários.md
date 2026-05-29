@@ -49,9 +49,9 @@ Para
 
 
 ## 6. Revisões e aprovações do documento
-| Autor | Órgão | Data | Descrição |
+| Autor | Turma | Data | Descrição |
 | :--- | :--- | :--- | :--- |
-| Fábio Elias da Silva e Fabiana de Jesus Santos | Prodabel/GSGOP | 01/06/2024 | Elaboração do caso de uso. |
+| Fabiana Santos | Tec Info 2026 | 29/05/2026 | Elaboração do caso de uso. |
 
 | Revisor | Órgão | Data | Descrição |
 | :--- | :--- | :--- | :--- |
