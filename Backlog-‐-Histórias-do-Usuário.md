@@ -10,8 +10,8 @@
 
 | Status | Código | História de Usuário | Atores |
 | :---: | :---: | :--- | :---: |
-| 🟢 Pronto | **HU01** | [[HUs / HU01 - Autenticação de Usuários]] | Todos os Funcionários |
-| 🟢 Pronto | **HU02** | [[HUs / HU02 - Solicitação de Cadastro]] | Novos Funcionários |
+| 🟢 Aberto| **HU01** | [[HUs / HU01 - Autenticação de Usuários]] | Todos os Funcionários |
+| 🟢 Aberto | **HU02** | [[HUs / HU02 - Cadastro de funcionarios]] | Novos Funcionários |
 
 ---
 
@@ -20,7 +20,7 @@
 | Status | Código | História de Usuário | Atores |
 | :---: | :---: | :--- | :---: |
 | 🟡 Em Dev | **HU06** | [[HUs / HU06 - Cadastro de Turmas]] | Direção |
-| 🟡 Em Dev | **HU07** | [[HUs / HU07 - Cadastro de Professores]] | Direção |
+| 🔴 Pendente | **HU07** | [[HUs / HU07 - Cadastro de Professores]] | Direção |
 
 ---
 
