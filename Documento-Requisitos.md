@@ -68,13 +68,11 @@ O sistema Ocossis é estritamente voltado para o registro e controle de ocorrên
 * **Critérios de Aceitação:**
   * O sistema será de acesso restrito de acordo com o perfil.
   * O sistema deve permitir logout seguro.
-* **[RF06] Cadastro de Professores:** O sistema deve possuir uma tela para cadastrar os professores da instituição. A interface deve exigir os campos: `Nome Completo`, `E-mail`, `Senha` e `Disciplina Associada`.
-* **[RF07] Cadastro de Disciplinas:** O sistema deve possuir uma tela para cadastrar as matérias da grade curricular. A interface deve exigir o `Nome da Disciplina` (ex: Matemática, História).
 
 ### `[RF002]` Cadastro do usuário
 * **Prioridade:** [x] Essencial | [ ] Importante | [ ] Desejável
-* **Descrição:** O sistema deve permitir que os usuários solicitem acesso.
-* **Critério de Aceitação:** O cadastro deve ficar ativo até que o diretor aprove. Logo em seguida, deve aparecer uma mensagem de sucesso.
+* **Descrição:** O sistema deve permitir o cadastro de funcionários (direção, supervisão, professores) para acesso à plataforma.
+* **Critério de Aceitação:** O cadastro deve exigir Nome, E-mail, Senha e Cargo, salvando o usuário ativo diretamente no banco de dados (sem necessidade de aprovação posterior).
 
 ### `[RF003]` Criação de ocorrências
 * **Prioridade:** [ ] Essencial | [x] Importante | [ ] Desejável
@@ -134,16 +132,15 @@ O sistema Ocossis é estritamente voltado para o registro e controle de ocorrên
 
 ### `[RS002]` - Cadastro de Funcionários / Solicitação de Acesso
 * **Atores:** Diretor, Vice-diretor
-* **Entradas:** Nome completo, cargo/permissão desejada e dados de acesso.
-* **Descrição:** Caso o usuário não tenha uma conta, ele poderá clicar em um botão de cadastro de funcionário. Na tela de cadastro constará o nome completo e opções de cargo/permissão para marcar:
-  * **Direção:** Acesso total ao site.
-  * **Supervisão:** Acesso total ao site.
-  * **Professores:** Permissão exclusiva de inserção de novos registros.
+* **Entradas:** Nome completo, E-mail, Senha e Cargo.
+* **Descrição:** O sistema deve possuir uma interface para registrar os funcionários autorizados. O sistema deve capturar os dados, criptografar a senha e salvar diretamente no banco, pois a tabela `funcionarios` não possui controle de status pendente.
 * **Fluxo Principal:**
-  1. O ator preenche o formulário de cadastro.
-  2. O sistema armazena os dados no banco SQL com status "Pendente" até a aprovação da direção.
+  1. O ator acessa a tela de Cadastro de Usuário.
+  2. O ator preenche os campos obrigatórios: Nome, E-mail, Senha e seleciona o Cargo.
+  3. O backend converte a Senha em Hash por segurança.
+  4. O sistema armazena os dados e exibe a mensagem de sucesso.
 * **Exceções:**
-  * Se os dados forem inválidos ou houver falha de banco, uma tela de erro estruturada aparecerá para o usuário.
+  * Se o e-mail já estiver em uso ou faltarem dados, o sistema emite um alerta de erro e interrompe o cadastro.
 
 ### `[RS003]` - Registro de Nova Ocorrência
 * **Atores:** Diretor ou Vice-diretor (e professores conforme nível de acesso)
