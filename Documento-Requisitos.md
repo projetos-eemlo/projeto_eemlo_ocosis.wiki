@@ -49,7 +49,7 @@ Para estabelecer a prioridade dos requisitos, foram adotadas as denominações *
 ## 2. Descrição Geral do Sistema
 
 ### 2.1 Escopo do Sistema
-*O que o sistema faz e, principalmente, o que ele não faz? Defina os limites da aplicação (ex: o sistema registra a ocorrência, mas não envia SMS para os pais nesta versão).*
+O sistema Ocossis é estritamente voltado para o registro e controle de ocorrências disciplinares internas. Ele permite o cadastro de alunos, funcionários, tipos de infração e o detalhamento temporal e textual do evento. Nesta primeira versão, o sistema **não** faz envio automático de e-mails para os pais, **não** possui integração com sistemas do MEC/Simade do estado, e **não** possui aplicativo nativo (apenas versão web).
 
 ### 2.2 Usuários do Sistema (Atores)
 
@@ -68,6 +68,8 @@ Para estabelecer a prioridade dos requisitos, foram adotadas as denominações *
 * **Critérios de Aceitação:**
   * O sistema será de acesso restrito de acordo com o perfil.
   * O sistema deve permitir logout seguro.
+* **[RF06] Cadastro de Professores:** O sistema deve possuir uma tela para cadastrar os professores da instituição. A interface deve exigir os campos: `Nome Completo`, `E-mail`, `Senha` e `Disciplina Associada`.
+* **[RF07] Cadastro de Disciplinas:** O sistema deve possuir uma tela para cadastrar as matérias da grade curricular. A interface deve exigir o `Nome da Disciplina` (ex: Matemática, História).
 
 ### `[RF002]` Cadastro do usuário
 * **Prioridade:** [x] Essencial | [ ] Importante | [ ] Desejável
@@ -107,13 +109,13 @@ Para estabelecer a prioridade dos requisitos, foram adotadas as denominações *
 
 ### `[RNF003]` Usabilidade
 * **Prioridade:** [ ] Essencial | [x] Importante | [ ] Desejável
-* **Descrição:** *Defina os requisitos de usabilidade aqui.*
-* **Critério de Aceitação:** *Defina os critérios de usabilidade aqui.*
+* **Descrição:** O sistema deve possuir interface responsiva e intuitiva.
+* **Critério de Aceitação:** As telas devem se adaptar corretamente a dispositivos móveis (celulares e tablets), permitindo que professores registrem ocorrências facilmente fora da sala dos professores.
 
 ### `[RNF004]` Hospedagem
-* **Prioridade:** [ ] Essencial | [ ] Importante | [ ] Desejável
-* **Descrição:** *Defina a infraestrutura de hospedagem aqui.*
-* **Critério de Aceitação:** *Defina os critérios aqui.*
+* **Prioridade:** [x] Essencial | [ ] Importante | [ ] Desejável
+* **Descrição:** O sistema e o banco de dados devem estar disponíveis na nuvem com alta disponibilidade.
+* **Critério de Aceitação:** O código frontend/backend deve estar alocado em um servidor web (como Apache/Nginx via provedores como Hostinger, AWS ou similares) e o banco de dados MySQL deve estar acessível remotamente pela aplicação com latência aceitável.
 
 ---
 
@@ -174,7 +176,8 @@ Para estabelecer a prioridade dos requisitos, foram adotadas as denominações *
 ---
 
 ## 6. Arquitetura de Dados / Modelagem de Dados
-* **6.1 Tabelas:** *Defina aqui o dicionário de dados do banco.* * **6.2 Modelagem:** *Insira ou referencie aqui o Diagrama de Entidade-Relacionamento (DER).*
+* **6.1 Tabelas:** O banco Relacional (MySQL) é estruturado em quatro entidades principais: `alunos` (dados e identificador Simade), `funcionarios` (credenciais e cargo), `tiposinfracao` (catálogo padronizado) e `ocorrencias` (tabela transacional unindo as chaves estrangeiras com data, horário e descrição).
+* **6.2 Modelagem:** *(Insira ou referencie aqui o Diagrama de Entidade-Relacionamento (DER))*
 
 ---
 
@@ -184,7 +187,7 @@ Para estabelecer a prioridade dos requisitos, foram adotadas as denominações *
 ---
 
 ## 8. Evolução do Sistema
-*Planejamento para o futuro deste software (Ex: Geração de relatórios consolidados em formato PDF, integração automatizada com sistemas governamentais estaduais/federais).*
+Planejamento para o futuro deste software (Ex: Geração de relatórios consolidados em formato PDF, integração automatizada com sistemas governamentais estaduais/federais).
 
 ---
 
