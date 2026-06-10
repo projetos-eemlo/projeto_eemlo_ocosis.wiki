@@ -11,17 +11,18 @@
 
 ## 2. História de usuário
 
-Eu
+*Eu* diretor
 
-Como
+*Quero* acessar o sistema
 
-Para
+*Para* cadastrar ocorrencias relacionadas alunos
 
 ### 2.1. Atores
-
+Diretor/ Vice-diretor
 
 ### 2.2. Formas de acesso
 
+O software executará localmene
 
 
 ## 3. Critérios de aceitação, regras, validação e definições de tela
