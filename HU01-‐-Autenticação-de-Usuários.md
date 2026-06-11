@@ -22,8 +22,7 @@ Diretor/ Vice-diretor
 
 ### 2.2. Formas de acesso
 
-O software executará localmene
-
+O software executará localmente.
 
 ## 3. Critérios de aceitação, regras, validação e definições de tela
 
@@ -36,15 +35,12 @@ O software executará localmene
 |CA04| Restrição de Acesso por Perfil - Dado que um usuário com outro perfil não autorizado (ex: Aluno) tenta fazer login,Quando o login for submetido,Então o sistema deve bloquear o acesso às telas da direção e exibir a mensagem: "Acesso restrito. Perfil não autorizado para esta aplicação."
 |CA05|Segurança de Senha Oculta - Dado que estou digitando a minha senha no campo correspondente,Quando os caracteres são inseridos,Então o sistema deve ocultá-los por padrão (usando asteriscos * ou pontos •), disponibilizando um ícone de "olho" para alternar a visibilidade.
 
-
-
 ### 3.2. Regras de negócio e validação
 | Regra | Descrição |
 | :--- | :--- |
 | RFU - 002 - Tela Inicial| O sistema deverá possuir uma tela inicial com:<br>1) Menu login destinado à autenticação e acesso dos funcionários cadastrados no sistema.|
-|Armazenamento de Sessão Local - Como o software executa localmente, a sessão deve expirar após 20 minutos de inatividade para evitar que o sistema fique aberto caso o Diretor se afaste do computador da secretaria.
-|Bloqueio por Tentativas - Após 5 tentativas consecutivas de login incorreto para o mesmo usuário, o acesso local deve ser temporariamente bloqueado por 5 minutos para evitar ataques de força bruta.
-|Máscara de Entrada - O campo de usuário deve aceitar e-mail corporativo ou a matrícula cadastrada no banco de dados local.
+|RN01|Armazenamento de Sessão Local - Como o software executa localmente, a sessão deve expirar após 20 minutos de inatividade para evitar que o sistema fique aberto caso o Diretor se afaste do computador da secretaria.
+|RN02|Bloqueio por Tentativas - Após 5 tentativas consecutivas de login incorreto para o mesmo usuário, o acesso local deve ser temporariamente bloqueado por 5 minutos para evitar ataques de força bruta.
 
 ### 3.3. Telas
 
@@ -61,8 +57,6 @@ obs: incluir diagrama de md do bd
 ### 4.1. Outros diagramas
 
 obs: incluir diagramas caso de uso e sequencia
-
-
 
 ## 6. Revisões e aprovações do documento
 | Autor | Turma | Data | Descrição |
