@@ -32,25 +32,22 @@ O software executará localmente.
 ### 3.1. Critérios de aceitação
 | Critério | Descrição |
 | :--- | :--- |
-| **CA01** | **Cadastro de Turma com Dados Válidos** - Dado que sou um administrador logado, quando preencho o formulário de nova turma com nome, ano letivo, turno e capacidade máxima, e clico em "Salvar", então o sistema deve registrar a turma e exibir uma mensagem de sucesso. |
-| **CA02** | **Validação de Campos Obrigatórios** - Dado que estou na tela de cadastro de turma, quando tento salvar sem preencher os campos obrigatórios, então o sistema deve exibir mensagens de erro e impedir o processamento. |
-| **CA03** | **Prevenção de Duplicidade** - Dado que tento cadastrar uma turma com um nome que já existe para o mesmo ano letivo, quando clico em "Salvar", então o sistema deve impedir a criação e informar que a turma já está cadastrada. |
-| **CA04** | **Edição de Informações** - Dado que existe uma turma cadastrada, quando altero as informações permitidas e clico em "Atualizar", então o sistema deve persistir as novas alterações e atualizar a listagem. |
-| **CA05** | **Bloqueio de Exclusão com Vínculo** - Dado que uma turma possui alunos matriculados, quando tento deletar esta turma, então o sistema deve impedir a exclusão e exibir um alerta informando que não é possível remover turmas com alunos ativos. |
-| **CA06** | **Filtros na Listagem** - Dado que estou na tela de consulta de turmas, quando aplico o filtro por "Ano Letivo" ou "Turno", então o sistema deve exibir apenas os registros que correspondam aos critérios selecionados. |
+|CA01| Autenticação de Perfil Autorizado - Dado que sou um usuário com o perfil de "Diretor" ou "Vice-diretor",Quando insiro minhas credenciais válidas na tela de login e clico em "Entrar",Então o sistema deve me autenticar com sucesso e me redirecionar para a tela de cadastro de ocorrências.
+|CA02| Bloqueio de Credenciais Inválidas - Dado que estou na tela de login,Quando insiro um usuário ou senha incorretos e clico em "Entrar",Então o sistema deve exibir a mensagem de erro: "Usuário ou senha incorretos" e me manter na tela de login.
+|CA03| Validação de Campos Obrigatórios - Dado que estou na tela de login,Quando tento clicar em "Entrar" deixando o campo de usuário ou o campo de senha em branco,Então o sistema deve destacar o campo vazio em vermelho e exibir o alerta: "Este campo é obrigatório".
+|CA04| Restrição de Acesso por Perfil - Dado que um usuário com outro perfil não autorizado (ex: Aluno) tenta fazer login,Quando o login for submetido,Então o sistema deve bloquear o acesso às telas da direção e exibir a mensagem: "Acesso restrito. Perfil não autorizado para esta aplicação."
+|CA05|Segurança de Senha Oculta - Dado que estou digitando a minha senha no campo correspondente,Quando os caracteres são inseridos,Então o sistema deve ocultá-los por padrão (usando asteriscos * ou pontos •), disponibilizando um ícone de "olho" para alternar a visibilidade.
 
 ### 3.2. Regras de negócio e validação
 | Regra | Descrição |
 | :--- | :--- |
-| **RN01** | **Limite de Capacidade** - O sistema deve validar se o número de alunos matriculados em uma turma nunca ultrapassa a "Capacidade Máxima" definida no cadastro. |
-| **RN02** | **Ano Letivo Único** - Uma turma deve ser vinculada obrigatoriamente a um ano letivo. O sistema não deve permitir que a mesma turma exista em dois anos diferentes sem o respectivo cadastro de ano. |
-| **RN03** | **Dependência de Professores/Disciplinas** - A exclusão de um registro de turma só será permitida se não houver vínculos ativos com professores ou grades de horários. |
-| **RN04** | **Formato do Código da Turma** - O código da turma deve seguir um padrão alfanumérico definido pelo sistema (ex: ANO-TURMA-TURNO), impedindo duplicidade global. |
-| **RN05** | **Status de Turma** - As turmas devem possuir um status ("Ativa", "Encerrada", "Suspensa"). Turmas com status "Encerrada" não podem sofrer alterações ou novas matrículas. |
+| RFU - 002 - Tela Inicial| O sistema deverá possuir uma tela inicial com:<br>1) Menu login destinado à autenticação e acesso dos funcionários cadastrados no sistema.|
+|RN01|Armazenamento de Sessão Local - Como o software executa localmente, a sessão deve expirar após 20 minutos de inatividade para evitar que o sistema fique aberto caso o Diretor se afaste do computador da secretaria.
+|RN02|Bloqueio por Tentativas - Após 5 tentativas consecutivas de login incorreto para o mesmo usuário, o acesso local deve ser temporariamente bloqueado por 5 minutos para evitar ataques de força bruta.
 
 ### 3.3. Telas
 
-incluir telas
+![login.png](imagens/login.png)
 
 ### 3.4. Descrição dos campos
 
