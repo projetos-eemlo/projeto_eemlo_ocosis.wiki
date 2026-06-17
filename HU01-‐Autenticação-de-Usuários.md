@@ -14,11 +14,9 @@ sistema e ter autorização para gerir os cadastros.
 
 ## 2. História de usuário
 
-*Eu* diretor
-
-*Quero* acessar o sistema
-
-*Para* cadastrar ocorrencias relacionadas alunos
+- **Eu** diretor
+- **Quero** acessar o sistema
+- **Para** cadastrar ocorrencias relacionadas alunos
 
 ### 2.1. Atores
 Diretor/ Vice-diretor

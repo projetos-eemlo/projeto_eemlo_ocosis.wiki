@@ -4,8 +4,8 @@
 * Cliente: Direção
 * Documento: História de usuário
 * Título: HU-03 - Manter turma
-* Autor(a): Fabiana J Santos
-* Data: Belo Horizonte, 29/05/2026.
+* Autor(a): Karlos / Brayan
+* Data: Belo Horizonte, 11/06/2026.
 
 ## 1. Descrição
 
@@ -71,9 +71,10 @@ Contruir telas
 | :--- | :--- | :--- | :--- |
 | Karlos  | Tec Info 2026 | 11/06/2026 | Elaboração HU|
 
-| Revisor | Órgão | Data | Descrição |
-| :--- | :--- | :--- | :--- |
-| Brayan Henrique| Tec Info 2026 | 11/06/2026 | Revisou a HU|
+| Revisor         | Órgão | Data       | Descrição |
+|:----------------| :--- |:-----------| :--- |
+| Brayan Henrique | Tec Info 2026 | 11/06/2026 | Revisou a HU|
+| Fabiana        |  | 16/06/2026 | Revisou a HU|
 
 | Aprovador | Órgão | Aprovado | Observações |
 | :--- | :--- | :--- | :--- |

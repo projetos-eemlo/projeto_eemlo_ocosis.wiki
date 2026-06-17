@@ -1,22 +1,22 @@
-# [HU‐03 ‐ Autenticação de Usuários]
+# [HU‐04 ‐ Manter alunos]
 
 * Escola Estadual Maria de Lourdes Oliveira
 * Projeto: OCOSIS (Sistema de Ocorrencias)
 * Cliente: Direção
 * Documento: História de usuário
-* Título: HU-03
+* Título: HU-03 - M
 * Autor(a): Arthur Albert e Miguel Silva
-* Data: Belo Horizonte, //2026.
+* Data: Belo Horizonte, 16/06/2026.
 
 ## 1. Descrição
 
+História de usuário (HU) que permite ao administradorcadastrar alunos e vinculá-los Às respectivas turmas.
+
 ## 2. História de usuário
 
-* Eu Diretor
-
-* Quero acessar o sistema
-
-* Para cadastar, editar ou remover alunos
+- **Eu** Diretor
+- **Quero** acessar o sistema
+- **Para** cadastar, editar ou remover alunos
 
 ### 2.1. Atores
 
@@ -24,7 +24,7 @@ Diretor
 
 ### 2.2. Formas de acesso
 
-O software funcionará localmente
+O software funcionará localmente.
 
 ## 3. Critérios de aceitação, regras, validação e definições de tela
 
@@ -36,6 +36,7 @@ O software funcionará localmente
 |CA02 | Ao ter acesso à lista de alunos como Diretor, será possível mover um aluno para outra turma já existente no sistema e remover aluno|
 |CA03 | Um mesmo aluno não podera estar catastrado em duas turmas diferentes ao mesmo tempo|
 |CA04 | Ao realizar o cancelamento de alguma ação/função, devera ser solicitada a confirmação da ação através de um modal|
+
 ### 3.2. Regras de negócio e validação
 
 | Critério | Descrição |
@@ -45,6 +46,9 @@ O software funcionará localmente
 
 ### 3.3. Telas
 
+PRODUZIR TELAS
+
+
 ### 3.4. Descrição dos campos
 
 ## 4. Modelo de dados
@@ -52,3 +56,16 @@ O software funcionará localmente
 ### 4.1. Outros diagramas
 
 ## 6. Revisões e aprovações do documento
+| Autor   | Turma | Data | Descrição |
+|:--------| :--- | :--- | :--- |
+| Arthur  | Tec Info 2026 | 29/05/2026 | Elaboração da HU. |
+| Miguel | Tec Info 2026 | 29/05/2026 | Elaboração da HU. |
+
+| Revisor | Órgão | Data | Descrição |
+| :--- | :--- | :--- | :--- |
+|  |  | | |
+| | | | |
+
+| Aprovador | Órgão | Aprovado | Observações |
+| :--- | :--- | :--- | :--- |
+| | | | |
