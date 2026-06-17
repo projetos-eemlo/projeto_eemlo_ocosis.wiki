@@ -13,19 +13,16 @@ História de usuário (HU) que permite ao administrador cadastrar, alterar ou ex
 
 ## 2. História de usuário
 
-*Eu* diretor/vice-diretor
-
-*Quero* cadastrar turmas
-
-*Para* vincular alunos a elas
+- **Eu** diretor/vice-diretor
+- **Quero** cadastrar turmas
+- **Para** vincular alunos a elas
 
 ### 2.1. Atores
 Diretor/Vice-diretor
 
 ### 2.2. Formas de acesso
 
-O software executará localmente
-
+O software executará localmente.
 
 ## 3. Critérios de aceitação, regras, validação e definições de tela
 
@@ -56,8 +53,9 @@ O software executará localmente
 
 ### 3.3. Telas
 
-Contruir telas
+ALTERAR TELA
 
+![HU0X_MANTER_TURMA.png](imagens/HU0X_MANTER_TURMA.png)
 
 ### 3.4. Descrição dos campos
 

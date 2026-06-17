@@ -13,9 +13,9 @@ Esta história de usuário descreve a funcionalidade de acesso ao perfil do alun
 
 ## 2. História de usuário
 
-Eu diretor / vice-diretor
-Quero acessar o relatório do aluno
-Para visualizar, editar, salvar e imprimir as ocorrências registradas.
+- **Eu** diretor / vice-diretor
+- **Quero** acessar o relatório do aluno
+- **Para** visualizar, editar, salvar e imprimir as ocorrências registradas.
 
 ### 2.1. Atores
 - Diretor / Vice-diretor (Acesso total: visualização, edição, salvar e imprimir)
@@ -38,7 +38,7 @@ O software executará localmente no navegador. O acesso se dá através do menu 
 * **RN01 - Resumo Automático:** O bloco "Resumo do Ano Letivo" deve calcular automaticamente o total de registros gerados no ano corrente e identificar a infração com maior número de reincidências.
 
 ### 3.3. Telas
-Protótipo de referência: `HU0X_EMITIR_RELATORIO_OCORRENCIA.png` (Interface "4. Perfil e Histórico").
+Protótipo de referência: ![HU0X_EMITIR_RELATORIO_OCORRENCIA.png](imagens/HU0X_EMITIR_RELATORIO_OCORRENCIA.png) (Interface "4. Perfil e Histórico").
 
 ### 3.4. Descrição dos campos
 * **Dados Cadastrais (Somente leitura):**

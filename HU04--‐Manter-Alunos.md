@@ -10,7 +10,7 @@
 
 ## 1. Descrição
 
-História de usuário (HU) que permite ao administradorcadastrar alunos e vinculá-los Às respectivas turmas.
+História de usuário (HU) que permite ao administrador cadastrar alunos e vinculá-los Às respectivas turmas.
 
 ## 2. História de usuário
 
