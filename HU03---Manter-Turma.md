@@ -7,13 +7,17 @@
 * Autor(a): Fabiana J Santos
 * Data: Belo Horizonte, 29/05/2026.
 
+## 1. Descrição
+
+História de usuário (HU) que permite ao administrador cadastrar, alterar ou excluir turmas.
+
 ## 2. História de usuário
 
 *Eu* diretor/vice-diretor
 
 *Quero* cadastrar turmas
 
-*Para* colocar alunos nelas
+*Para* vincular alunos a elas
 
 ### 2.1. Atores
 Diretor/Vice-diretor
@@ -40,6 +44,9 @@ O software executará localmente
 | RNU - 006 - Exibição de turma | O sistema deve exibir as turmas do banco de bancos que estejam vazias de alunos ou não, em ordem de criação.|
 
 ### 3.3. Telas
+
+Contruir telas
+
 
 ### 3.4. Descrição dos campos
 
